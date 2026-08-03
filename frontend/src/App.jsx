@@ -3,7 +3,7 @@ import Dashboard from './pages/Dashboard'
 import CallDetail from './pages/CallDetail'
 import Calls from './pages/Calls'
 import Agents from './pages/Agents'
-import AskAi from './pages/AskAi'
+import AskAi from './pages/AskAI'
 
 function App() {
   return (
