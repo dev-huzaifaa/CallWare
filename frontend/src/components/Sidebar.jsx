@@ -12,10 +12,12 @@ function Sidebar() {
   return (
     
     <aside className="w-16 sm:w-20 md:w-56 shrink-0 border-r border-hairline h-screen px-2 md:px-4 py-4 md:py-6 flex flex-col items-center md:items-start overflow-hidden">
-      <div className="flex items-center gap-2 px-2 mb-6 md:mb-8">
-        <Logo />
-        <span className="font-display font-semibold text-lg hidden md:inline">Callwave</span>
-      </div>
+     <div className="flex flex-col md:flex-row items-center md:items-center gap-1 md:gap-2 px-2 mb-6 md:mb-8">
+           <Logo />
+    <span className="font-display font-semibold text-[10px] sm:text-xs md:text-lg leading-none text-center md:text-left">
+             Callwave
+       </span>
+     </div>
       <nav className="space-y-1 w-full">
         {navItems.map(item => (
           <NavLink
