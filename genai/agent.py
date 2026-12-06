@@ -84,7 +84,7 @@ Once you have enough information, respond with a final JSON assessment containin
     
     for turn in range(max_turns):
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=messages,
             tools=TOOLS_SCHEMA,
         )

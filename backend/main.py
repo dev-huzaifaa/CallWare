@@ -49,6 +49,7 @@ async def upload_call(
 
     return {"call_id": call_id, "status": "processing"}
 
+
 @app.get("/insights")
 def get_insights():
     return generate_insights()

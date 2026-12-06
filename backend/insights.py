@@ -53,7 +53,7 @@ def generate_insights():
 
     try:
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=[
                 {"role": "system", "content": "You are a QA insights assistant. Based on these call excerpts from the same topic cluster, write ONE short, actionable recommendation (max 25 words) for the support team."},
                 {"role": "user", "content": examples_joined}
