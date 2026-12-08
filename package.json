@@ -1,0 +1,22 @@
+{
+  "name": "callware",
+  "version": "1.0.0",
+  "description": "Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-huzaifaa/CallWare.git"
+  },
+  "author": "Al-Abad",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dev-huzaifaa/CallWare/issues"
+  },
+  "homepage": "https://github.com/dev-huzaifaa/CallWare#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
