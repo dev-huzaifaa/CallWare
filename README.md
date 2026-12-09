@@ -1,7 +1,8 @@
-#Members:
-Huzaifa Farooq  70149954
-Wahad Ahmed  70146990
-Al-Abad Adil  70148954
+# Members:
+
+1. Huzaifa Farooq  70149954
+2. Wahad Ahmed  70146990
+3. Al-Abad Adil  70148954
 
 # Callwave — AI Call Quality Analyzer
 
