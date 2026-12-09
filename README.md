@@ -1,3 +1,8 @@
+#Members:
+Huzaifa Farooq  70149954
+Wahad Ahmed  70146990
+Al-Abad Adil  70148954
+
 # Callwave — AI Call Quality Analyzer
 
 Callwave is an AI-powered call quality analyzer for customer support teams. It automates what QA staff currently do manually — listening to calls and filling out evaluation forms — by transcribing calls, detecting sentiment, and auto-scoring them against a QA rubric.
